@@ -48,27 +48,33 @@ code{background:#f6eeee;padding:1px 4px;border-radius:3px}
 <li>You can turn location off at any time in <strong>iOS Settings &gt; BurgerBurn &gt; Location</strong>. If you do, background alerts will stop working.</li>
 </ul>
 <h3>2.2 Information stored on your device</h3>
-<p>The app keeps some things on your phone so it works, for example:
-- Your settings, such as the tone you picked (Nice, Mean, or Savage), which chains to watch or hide on the map, and whether you've agreed to the Savage mode warning.
-- A record of your recent stops and your answers to the visit survey (whether you ate there, stopped without eating, or were just driving by).
-- A short local record of recent alerts, used to avoid sending you repeats.
-- Incoming friend roasts, copied to your phone so they can show up in a notification even with a weak signal, along with your friend roast settings (paused, muted friends, and roasts you reported).
-- A profile you save on the phone, if cloud accounts are not connected.</p>
+<p>The app keeps some things on your phone so it works, for example:</p>
+<ul>
+<li>Your settings, such as the tone you picked (Nice, Mean, or Savage), which chains to watch or hide on the map, and whether you've agreed to the Savage mode warning.</li>
+<li>A record of your recent stops and your answers to the visit survey (whether you ate there, stopped without eating, or were just driving by).</li>
+<li>A short local record of recent alerts, used to avoid sending you repeats.</li>
+<li>Incoming friend roasts, copied to your phone so they can show up in a notification even with a weak signal, along with your friend roast settings (paused, muted friends, and roasts you reported).</li>
+<li>A profile you save on the phone, if cloud accounts are not connected.</li>
+</ul>
 <p>Local copies of this information stay on your phone. When you answer a visit survey, BurgerBurn also logs a de-identified survey event, as described in Section 2.8.</p>
 <h3>2.3 Account and profile information</h3>
-<p>A profile is optional. If you choose to create one, we collect:
-- <strong>Email address</strong>, which you confirm with a one-time code sent to that email. There is no password.
-- <strong>Display name</strong>, the name shown on your profile.
-- <strong>Username</strong>, a unique @username that friends use to find you.
-- <strong>Bio</strong>, an optional short note, such as a goal.</p>
+<p>A profile is optional. If you choose to create one, we collect:</p>
+<ul>
+<li><strong>Email address</strong>, which you confirm with a one-time code sent to that email. There is no password.</li>
+<li><strong>Display name</strong>, the name shown on your profile.</li>
+<li><strong>Username</strong>, a unique @username that friends use to find you.</li>
+<li><strong>Bio</strong>, an optional short note, such as a goal.</li>
+</ul>
 <p>Other signed-in users can see your display name, @username, and bio when they search for your @username or when you are connected as friends or through a friend request. <strong>Your email address is not shown to other users.</strong></p>
 <p>When cloud accounts are connected, account information is stored with <strong>Supabase</strong>, a cloud database provider that hosts data for us under contract. If cloud accounts are not connected, a profile you save stays on your phone. You don't need an account to use restaurant alerts.</p>
 <h3>2.4 Friends and friend roasts</h3>
 <p>You can add friends by searching for their @username and accepting or declining friend requests. Accepted friends can send each other custom roasts (up to 180 characters), optionally tagged for one of the 27 chains the app watches. When you stop at a restaurant, a roast a friend sent you may appear in your notification.</p>
-<p>For this, we store:
-- <strong>Friend connections and requests</strong>, including who sent a request and whether it was accepted.
-- <strong>Friend roasts</strong>: who wrote the roast, who it was sent to, the text, the optional chain it was written for, and when it was sent.
-- <strong>Reports and blocks</strong>: if you report a roast, we store who reported it, which roast, and an optional reason. If you block someone, we store who blocked whom.</p>
+<p>For this, we store:</p>
+<ul>
+<li><strong>Friend connections and requests</strong>, including who sent a request and whether it was accepted.</li>
+<li><strong>Friend roasts</strong>: who wrote the roast, who it was sent to, the text, the optional chain it was written for, and when it was sent.</li>
+<li><strong>Reports and blocks</strong>: if you report a roast, we store who reported it, which roast, and an optional reason. If you block someone, we store who blocked whom.</li>
+</ul>
 <p><strong>Friends are not told where you were or which restaurant you stopped at.</strong> The chain tag on a roast is chosen by the person who writes it. Your location and stop history are not shared with friends. When you answer a visit survey, BurgerBurn may log a de-identified survey event as described in Section 2.8. That event does not identify you to friends and does not include your name, email address, @username, phone number, or account ID.</p>
 <p>You can pause friend roasts, mute or remove a friend, block a user, and report a roast in the app. See the Terms of Use for our rules about content people write.</p>
 <h3>2.5 Purchases</h3>
@@ -78,51 +84,61 @@ code{background:#f6eeee;padding:1px 4px;border-radius:3px}
 <h3>2.7 Restaurant data</h3>
 <p>Restaurant locations come from <strong>OpenStreetMap</strong>. © OpenStreetMap contributors. The data is available under the Open Database License (ODbL): https://www.openstreetmap.org/copyright. The app includes 68,853 US drive-thru fast food locations from 27 chains. The restaurant list is available under the ODbL on our <a href="data.html">Restaurant data</a> page. The app does not send your location to OpenStreetMap.</p>
 <h3>2.8 De-identified visit survey insights</h3>
-<p>Whenever a user answers a visit survey in BurgerBurn — whether they ate there, stopped without eating, or were just driving by — BurgerBurn logs a <strong>de-identified</strong> survey event containing:
-- Restaurant chain
-- Survey outcome (<code>ate there</code>, <code>stopped, didn't eat</code>, or <code>just driving by</code>)
-- Notification mode (<code>Nice</code>, <code>Mean</code>, <code>Savage</code>, and whether a friend roast fired)
-- Date, day of week, and local hour
-- Restaurant location details from our OpenStreetMap dataset (city, state, postal code, and specific store address or intersection when available)</p>
+<p>Whenever a user answers a visit survey in BurgerBurn — whether they ate there, stopped without eating, or were just driving by — BurgerBurn logs a <strong>de-identified</strong> survey event containing:</p>
+<ul>
+<li>Restaurant chain</li>
+<li>Survey outcome (<code>ate there</code>, <code>stopped, didn't eat</code>, or <code>just driving by</code>)</li>
+<li>Notification mode (<code>Nice</code>, <code>Mean</code>, <code>Savage</code>, and whether a friend roast fired)</li>
+<li>Date, day of week, and local hour</li>
+<li>Restaurant location details from our OpenStreetMap dataset (city, state, postal code, and specific store address or intersection when available)</li>
+</ul>
 <p>These survey logs <strong>do not</strong> include the user's name, email address, <code>@username</code>, phone number, account ID, or continuous personal GPS trails.</p>
 <p>This logging applies to free and paid users. It is part of using BurgerBurn after you accept this Privacy Policy and the Terms of Use on the first-launch agreement screen.</p>
 <hr />
 <h2>3. How we use information</h2>
-<p>We use information to:
-- Send you alerts when you stop at a fast food restaurant, in the tone you chose.
-- Create and manage your account and profile, and verify your email with a one-time code.
-- Let friends find each other, manage friend requests, and deliver friend roasts.
-- Review reports of abusive roasts and enforce our content rules.
-- Keep paid features working after a purchase.
-- Fix bugs, improve the app, and keep it secure.
-- Log de-identified visit survey events, as described in Section 2.8.
-- Aggregate and analyze de-identified survey responses, and create aggregated, de-identified insights, as described in Section 4.
-- Follow the law and enforce our Terms of Use.</p>
+<p>We use information to:</p>
+<ul>
+<li>Send you alerts when you stop at a fast food restaurant, in the tone you chose.</li>
+<li>Create and manage your account and profile, and verify your email with a one-time code.</li>
+<li>Let friends find each other, manage friend requests, and deliver friend roasts.</li>
+<li>Review reports of abusive roasts and enforce our content rules.</li>
+<li>Keep paid features working after a purchase.</li>
+<li>Fix bugs, improve the app, and keep it secure.</li>
+<li>Log de-identified visit survey events, as described in Section 2.8.</li>
+<li>Aggregate and analyze de-identified survey responses, and create aggregated, de-identified insights, as described in Section 4.</li>
+<li>Follow the law and enforce our Terms of Use.</li>
+</ul>
 <hr />
 <h2>4. De-identified visit survey insights: aggregation, licensing, and sale</h2>
 <p>We want to be upfront about this.</p>
 <p><strong>What we log.</strong> Whenever a user answers a visit survey in BurgerBurn, we log a de-identified survey event as described in Section 2.8.</p>
 <p><strong>What we may do.</strong> BurgerBurn may aggregate and analyze these de-identified survey responses. BurgerBurn may license or sell <strong>aggregated, de-identified insights</strong> (for example, store-level or area-level fast-food visit and conversion trends, subject to minimum-count aggregation thresholds) to third-party businesses and partners.</p>
-<p><strong>How we protect you when we do it.</strong>
-- The insights are <strong>aggregated</strong>, meaning they combine data from many survey events.
-- They are <strong>de-identified</strong>, meaning they don't include names, emails, @usernames, phone numbers, account IDs, device IDs, or anything else meant to identify you.
-- We use <strong>minimum-count aggregation thresholds</strong>: we won't publish, license, or sell an insight unless enough survey events are included, so that no one person stands out.
-- BurgerBurn <strong>never sells individual-level location data or personal contact details</strong>, and we don't sell lists of users or their identities.</p>
-<p><strong>Your agreement.</strong>
-- Before using BurgerBurn, every user, both free and paid, must accept this Privacy Policy and the Terms of Use on the first-launch agreement screen.
-- Using BurgerBurn constitutes agreement to the collection and use of de-identified visit survey insights described in this policy.
-- Users who do not agree cannot use the app.</p>
+<p><strong>How we protect you when we do it.</strong></p>
+<ul>
+<li>The insights are <strong>aggregated</strong>, meaning they combine data from many survey events.</li>
+<li>They are <strong>de-identified</strong>, meaning they don't include names, emails, @usernames, phone numbers, account IDs, device IDs, or anything else meant to identify you.</li>
+<li>We use <strong>minimum-count aggregation thresholds</strong>: we won't publish, license, or sell an insight unless enough survey events are included, so that no one person stands out.</li>
+<li>BurgerBurn <strong>never sells individual-level location data or personal contact details</strong>, and we don't sell lists of users or their identities.</li>
+</ul>
+<p><strong>Your agreement.</strong></p>
+<ul>
+<li>Before using BurgerBurn, every user, both free and paid, must accept this Privacy Policy and the Terms of Use on the first-launch agreement screen.</li>
+<li>Using BurgerBurn constitutes agreement to the collection and use of de-identified visit survey insights described in this policy.</li>
+<li>Users who do not agree cannot use the app.</li>
+</ul>
 <p><strong>A note on the law.</strong> Some US state privacy laws define "sell" and "share" broadly. Even when data is aggregated and de-identified, we prefer to disclose this openly.</p>
 <hr />
 <h2>5. Who we share information with</h2>
-<p>We share information only as described here:
-- <strong>Service providers</strong> who help us run the app, such as Supabase for account, profile, friend, and friend roast storage, providers that store de-identified visit survey logs, and any analytics or crash-reporting providers we add. They may use information only to provide services to us.
-- <strong>Apple</strong>, for in-app purchases, subscriptions, and App Store services.
-- <strong>Other users and friends.</strong> Your display name, @username, and bio can be seen by signed-in users who search for your @username. Friends you accept can see your profile and the roasts you send them. As explained in Section 2.4, friends are not told where you were or which restaurant you stopped at.
-- <strong>Partners and healthy brands through referral or affiliate links.</strong> If you tap a link to a partner, that partner may see that you came from BurgerBurn. We do not give partners your name, contact details, or location.
-- <strong>Buyers and licensees of aggregated, de-identified insights</strong>, but only as described in Section 4.
-- <strong>Legal and safety reasons.</strong> We may disclose information if the law requires it, to protect our rights or users' safety, or as part of a merger, sale, or transfer of the business. If that happens, this policy still applies to your information.
-- <strong>With your permission</strong>, in any other case.</p>
+<p>We share information only as described here:</p>
+<ul>
+<li><strong>Service providers</strong> who help us run the app, such as Supabase for account, profile, friend, and friend roast storage, providers that store de-identified visit survey logs, and any analytics or crash-reporting providers we add. They may use information only to provide services to us.</li>
+<li><strong>Apple</strong>, for in-app purchases, subscriptions, and App Store services.</li>
+<li><strong>Other users and friends.</strong> Your display name, @username, and bio can be seen by signed-in users who search for your @username. Friends you accept can see your profile and the roasts you send them. As explained in Section 2.4, friends are not told where you were or which restaurant you stopped at.</li>
+<li><strong>Partners and healthy brands through referral or affiliate links.</strong> If you tap a link to a partner, that partner may see that you came from BurgerBurn. We do not give partners your name, contact details, or location.</li>
+<li><strong>Buyers and licensees of aggregated, de-identified insights</strong>, but only as described in Section 4.</li>
+<li><strong>Legal and safety reasons.</strong> We may disclose information if the law requires it, to protect our rights or users' safety, or as part of a merger, sale, or transfer of the business. If that happens, this policy still applies to your information.</li>
+<li><strong>With your permission</strong>, in any other case.</li>
+</ul>
 <p>We do not use third-party advertising SDKs today. If that changes, we'll update this policy.</p>
 <hr />
 <h2>6. Your choices</h2>
@@ -137,13 +153,15 @@ code{background:#f6eeee;padding:1px 4px;border-radius:3px}
 </ul>
 <hr />
 <h2>7. Your privacy rights (US state laws)</h2>
-<p>Depending on where you live, laws such as the California Consumer Privacy Act, as amended by the CPRA, and similar laws in other states may give you the right to:
-- <strong>Know</strong> what personal information we collect, use, and disclose.
-- <strong>Access</strong> a copy of your personal information.
-- <strong>Correct</strong> inaccurate personal information.
-- <strong>Delete</strong> your personal information.
-- <strong>Opt out of the sale or sharing</strong> of your personal information, and limit the use of sensitive personal information such as precise geolocation.
-- <strong>Not be treated differently</strong> for using your privacy rights.</p>
+<p>Depending on where you live, laws such as the California Consumer Privacy Act, as amended by the CPRA, and similar laws in other states may give you the right to:</p>
+<ul>
+<li><strong>Know</strong> what personal information we collect, use, and disclose.</li>
+<li><strong>Access</strong> a copy of your personal information.</li>
+<li><strong>Correct</strong> inaccurate personal information.</li>
+<li><strong>Delete</strong> your personal information.</li>
+<li><strong>Opt out of the sale or sharing</strong> of your personal information, and limit the use of sensitive personal information such as precise geolocation.</li>
+<li><strong>Not be treated differently</strong> for using your privacy rights.</li>
+</ul>
 <p>Precise location is treated as "sensitive personal information" under some of these laws. Location matching for alerts happens on your device. We do not receive a continuous personal GPS trail. De-identified visit survey logs include restaurant location details from our OpenStreetMap dataset, as described in Section 2.8.</p>
 <p><strong>How to use your rights:</strong> use the in-app account deletion and privacy settings, or email us at meanitfr.support@gmail.com. We may need to verify that you are the person the request is about. You may use an authorized agent where the law allows. We'll respond within the time the law requires.</p>
 <p><strong>Do Not Sell or Share.</strong> BurgerBurn never sells individual-level location data or personal contact details. We may license or sell aggregated, de-identified insights as described in Section 4. You can email us at meanitfr.support@gmail.com with the subject "Do Not Sell or Share."</p>
