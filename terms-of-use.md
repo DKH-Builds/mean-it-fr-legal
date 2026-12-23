@@ -5,7 +5,7 @@
 
 These Terms of Use ("Terms") are an agreement between you and Douglas Handley ("BurgerBurn," "we," "us," or "our"). They cover your use of the BurgerBurn iPhone app and related services (the "App").
 
-**By downloading or using the App, you agree to these Terms and to our [Privacy Policy](privacy.html).** If you don't agree, don't use the App.
+**Before using BurgerBurn, every user — both free and paid — must accept these Terms of Use and our [Privacy Policy](privacy.html) on the first-launch agreement screen.** Using BurgerBurn constitutes agreement to these Terms, to the Privacy Policy, and to the collection and use of de-identified visit survey insights described in the Privacy Policy. Users who do not agree cannot use the App.
 
 ---
 
@@ -28,12 +28,16 @@ These Terms of Use ("Terms") are an agreement between you and Douglas Handley ("
 
 You must be **at least 17 years old** to use the App. By using it, you confirm that you are 17 or older and that you can agree to these Terms. If you are under 18, you confirm that a parent or legal guardian has reviewed and agreed to these Terms for you.
 
+Before using BurgerBurn, every user, both free and paid, must accept these Terms of Use and the Privacy Policy on the first-launch agreement screen. Using BurgerBurn constitutes agreement to the collection and use of de-identified visit survey insights described in the Privacy Policy. Users who do not agree cannot use the App.
+
 ## 2. What the App does
 
 BurgerBurn uses your iPhone's location, with your permission, to notice when you stop at a fast food restaurant. It then sends you a local notification in one of three tones:
 - **Nice mode:** a polite nudge.
 - **Mean mode:** a roast.
 - **Savage mode:** a harsher roast, which may include jokes about weight and body. You must opt in after reading a warning.
+
+After a stop, the App may ask you a visit survey: whether you ate there, stopped without eating, or were just driving by. When you answer, BurgerBurn logs a de-identified survey event as described in Section 15 and in the Privacy Policy.
 
 The App shows nearby fast food restaurants on a map. Restaurant locations come from OpenStreetMap (see Section 14).
 
@@ -155,7 +159,20 @@ Restaurant locations in the App come from OpenStreetMap. © OpenStreetMap contri
 
 ## 15. Privacy
 
-Our [Privacy Policy](privacy.html) explains how we handle information, including location and the possible future use of aggregated, area-level insights. It's part of these Terms.
+Our [Privacy Policy](privacy.html) explains how we handle information, including location, optional accounts, friend roasts, and de-identified visit survey insights. It's part of these Terms.
+
+Before using BurgerBurn, every user, both free and paid, must accept these Terms of Use and the Privacy Policy on the first-launch agreement screen. Using BurgerBurn constitutes agreement to the collection and use of de-identified visit survey insights described in the Privacy Policy. Users who do not agree cannot use the App.
+
+Whenever a user answers a visit survey in BurgerBurn — whether they ate there, stopped without eating, or were just driving by — BurgerBurn logs a **de-identified** survey event containing:
+- Restaurant chain
+- Survey outcome (`ate there`, `stopped, didn't eat`, or `just driving by`)
+- Notification mode (`Nice`, `Mean`, `Savage`, and whether a friend roast fired)
+- Date, day of week, and local hour
+- Restaurant location details from our OpenStreetMap dataset (city, state, postal code, and specific store address or intersection when available)
+
+These survey logs **do not** include the user's name, email address, `@username`, phone number, account ID, or continuous personal GPS trails.
+
+BurgerBurn may aggregate and analyze these de-identified survey responses, and may license or sell **aggregated, de-identified insights** (for example, store-level or area-level fast-food visit and conversion trends, subject to minimum-count aggregation thresholds) to third-party businesses and partners. BurgerBurn never sells individual-level location data or personal contact details.
 
 ## 16. Ending your use
 
