@@ -1,4 +1,4 @@
-The restaurant list in mean-it-fr-restaurants.csv is derived from OpenStreetMap.
+The restaurant lists in burgerburn-restaurants.csv and mean-it-fr-restaurants.csv (an exact copy kept for older links) are derived from OpenStreetMap.
 
 © OpenStreetMap contributors
 https://www.openstreetmap.org/copyright
