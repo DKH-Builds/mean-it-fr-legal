@@ -174,15 +174,15 @@ Depending on where you live, laws such as the California Consumer Privacy Act, a
 
 Precise location is treated as "sensitive personal information" under some of these laws. Location matching for alerts happens on your device. We do not receive a continuous personal GPS trail. De-identified visit survey logs include restaurant location details from our OpenStreetMap dataset, as described in Section 2.8.
 
-**How to use your rights:** use the in-app account deletion and privacy settings, or email us at meanitfr.support@gmail.com. We may need to verify that you are the person the request is about. You may use an authorized agent where the law allows. We'll respond within the time the law requires.
+**How to use your rights:** use the in-app account deletion and privacy settings, or email us at support@getburgerburn.com. We may need to verify that you are the person the request is about. You may use an authorized agent where the law allows. We'll respond within the time the law requires.
 
-**Do Not Sell or Share.** BurgerBurn never sells individual-level location data or personal contact details. We may license or sell aggregated, de-identified insights as described in Section 4. You can email us at meanitfr.support@gmail.com with the subject "Do Not Sell or Share."
+**Do Not Sell or Share.** BurgerBurn never sells individual-level location data or personal contact details. We may license or sell aggregated, de-identified insights as described in Section 4. You can email us at support@getburgerburn.com with the subject "Do Not Sell or Share."
 
 ---
 
 ## 8. Children
 
-BurgerBurn is not intended for anyone under 17. We do not knowingly collect personal information from children under 13, or from anyone under 17. If you believe someone under 17 has given us personal information, contact us at meanitfr.support@gmail.com and we'll delete it.
+BurgerBurn is not intended for anyone under 17. We do not knowingly collect personal information from children under 13, or from anyone under 17. If you believe someone under 17 has given us personal information, contact us at support@getburgerburn.com and we'll delete it.
 
 ---
 
@@ -211,7 +211,7 @@ We may update this policy as the app changes. If we make a material change, we'l
 ## 12. Contact us
 
 Douglas Handley
-Email: meanitfr.support@gmail.com
+Email: support@getburgerburn.com
 
 ---
 

@@ -70,7 +70,7 @@ You understand that using an app that sends harsh or humorous messages about foo
 - A profile is optional. You can create one with your email address, which you confirm with a one-time code, plus a display name, a unique @username, and an optional bio. You don't need a profile to get restaurant alerts.
 - Your display name, @username, and bio can be seen by other signed-in users who search for your @username or who are connected with you. Don't put private information, such as your address or phone number, in your profile.
 - Give accurate information, and keep access to your email account secure. You're responsible for activity on your account.
-- Tell us right away at meanitfr.support@gmail.com if you think someone else is using your account.
+- Tell us right away at support@getburgerburn.com if you think someone else is using your account.
 - You can permanently delete your account in the App at any time from **Friends > Profile > Delete account**. This removes your profile, friend connections, and friend roasts.
 
 ## 7. Friend roasts and content you write
@@ -102,7 +102,7 @@ This license lasts while your User Content is in the App. If you delete it, or d
 - **Block** a user, which removes them from your friends and hides their roasts. Blocked users can't find you by @username.
 - **Report** a roast that breaks these rules. A reported roast is hidden on your phone and logged for review.
 
-You can also report content or users by emailing meanitfr.support@gmail.com. We don't have to monitor all User Content, but we may.
+You can also report content or users by emailing support@getburgerburn.com. We don't have to monitor all User Content, but we may.
 
 **7.6 Other people's content.** Friend roasts are written by other users, not by us. We aren't responsible for what other users write, though we will act on reports as described above.
 
@@ -188,7 +188,7 @@ We may update these Terms. If we make a material change, we'll tell you in the A
 
 **18.1 Governing law.** These Terms are governed by the laws of the State of Tennessee, without regard to its conflict-of-laws rules.
 
-**18.2 Talk to us first.** If you have a problem, please contact us at meanitfr.support@gmail.com first. Most issues can be solved informally.
+**18.2 Talk to us first.** If you have a problem, please contact us at support@getburgerburn.com first. Most issues can be solved informally.
 
 **18.3 Courts.** If we can't solve it informally, any dispute will be resolved in the state or federal courts located in Knox County, Tennessee, and you and we agree to those courts' jurisdiction.
 
@@ -214,4 +214,4 @@ You acknowledge that:
 ## 21. Contact us
 
 Douglas Handley
-Email: meanitfr.support@gmail.com
+Email: support@getburgerburn.com
