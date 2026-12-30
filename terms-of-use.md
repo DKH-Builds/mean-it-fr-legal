@@ -67,8 +67,8 @@ You understand that using an app that sends harsh or humorous messages about foo
 
 ## 6. Accounts and profiles
 
-- A profile is optional. You can create one with your email address, which you confirm with a one-time code, plus a display name, a unique @username, and an optional bio. You don't need a profile to get restaurant alerts. You can also choose optional profile tags: age range, gender, and goal.
-- Your display name, @username, and bio can be seen by other signed-in users who search for your @username or who are connected with you. Don't put private information, such as your address or phone number, in your profile.
+- A profile is optional. You can create one with your email address, which you confirm with a one-time code, plus a display name, a unique @username, and an optional bio. You don't need a profile to get restaurant alerts. You may also optionally provide a phone number. It is kept private to your account and is not shown to friends or in search. You can also choose optional profile tags: age range, gender, and goal.
+- Your display name, @username, and bio can be seen by other signed-in users who search for your @username or who are connected with you. Don't put private information, such as your address, in your public profile fields. An optional phone number, if you add one, is kept private to your account.
 - Give accurate information, and keep access to your email account secure. You're responsible for activity on your account.
 - Tell us right away at support@getburgerburn.com if you think someone else is using your account.
 - You can permanently delete your account in the App at any time from **Friends > Profile > Delete account**. This removes your profile, friend connections, friend roasts, and friends' stops. Anonymous copies of roast text, with names and usernames removed and with no link to any account, may be kept as described in Section 7 and in the Privacy Policy.

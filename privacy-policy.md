@@ -16,7 +16,7 @@ We wrote this in plain English on purpose. Please read it before you use the app
 - **You must accept this policy and the Terms of Use to use BurgerBurn.** This applies to every user, both free and paid, on the first-launch agreement screen. Using BurgerBurn constitutes agreement to the collection and use of de-identified visit survey insights described in this policy. Users who do not agree cannot use the app.
 - **Location matching stays on your phone.** BurgerBurn uses your location in the background ("Always") to notice when you stop at a fast food restaurant and then send you a notification. That matching happens on your iPhone. We do not receive a continuous personal GPS trail.
 - **Visit surveys are logged in de-identified form.** Whenever you answer a visit survey — whether you ate there or skipped — BurgerBurn logs a de-identified survey event with the restaurant chain, store or intersection, city, state, and ZIP, the survey outcome, roast mode, time, how long you stayed near the restaurant, a random non-personal install identifier, which roast message and mode were shown and whether you skipped or stopped, and any optional reason tags or profile tags you choose. These logs do not include your name, email address, @username, phone number, account ID, or continuous personal GPS trails.
-- **A profile is optional.** You can use restaurant alerts without one. If you create a profile, we collect your email address, which you confirm with a one-time code, plus a display name, a unique @username, and an optional bio. You can also choose optional profile tags (age range, gender, and goal). Those tags are used in de-identified survey logs if you pick them.
+- **A profile is optional.** You can use restaurant alerts without one. If you create a profile, we collect your email address, which you confirm with a one-time code, plus a display name, a unique @username, and an optional bio. You may also optionally provide a phone number. It is kept private to your account and is not shown to friends or in search. You can also choose optional profile tags (age range, gender, and goal). Those tags are used in de-identified survey logs if you pick them.
 - **Friends can send each other roasts.** If you add friends, we store your friend connections and the roasts you send and receive so we can deliver them. We may review roasts for safety and moderation. You can report a roast or block a user.
 - **Friends' stops on the map are off unless you turn them on.** If you opt in, accepted friends can see your confirmed "Ate there" stops: the restaurant and the date, never your live location. Turning the setting off, or deleting your account, removes those stops from friends' view.
 - **We keep an anonymous copy of roast text** with names and usernames removed, along with the chain and whether the roast led to a skip or a stop. That copy has no link to any account. We keep it even after the roast or the account is deleted, and we use it to improve BurgerBurn's own roast messages.
@@ -45,6 +45,7 @@ The app keeps some things on your phone so it works, for example:
 - A short local record of recent alerts, used to avoid sending you repeats.
 - Incoming friend roasts, copied to your phone so they can show up in a notification even with a weak signal, along with your friend roast settings (paused, muted friends, and roasts you reported).
 - A profile you save on the phone, if cloud accounts are not connected.
+- An optional phone number you add to your profile, if you choose to provide one.
 - Optional profile tags you choose, such as age range, gender, and goal, if you set them.
 
 Local copies of this information stay on your phone. When you answer a visit survey, BurgerBurn also logs a de-identified survey event, as described in Section 2.8.
@@ -56,9 +57,10 @@ A profile is optional. If you choose to create one, we collect:
 - **Display name**, the name shown on your profile.
 - **Username**, a unique @username that friends use to find you.
 - **Bio**, an optional short note, such as a goal.
+- **Phone number**, which is optional. You may provide a phone number if you want to. We do not verify it with a text message. It is kept private to your account and is not shown to friends or in search. We use it for account support and, in the future, to help friends find each other only if you choose. BurgerBurn will not send marketing texts without separate, express consent. You can remove your phone number anytime in Edit profile. It is deleted with your account.
 - **Optional profile tags** you can choose: age range, gender, and goal. These tags are optional. If you choose them, they may be included in de-identified visit survey logs, as described in Section 2.8. They are not shown to other users as part of your public profile.
 
-Other signed-in users can see your display name, @username, and bio when they search for your @username or when you are connected as friends or through a friend request. **Your email address is not shown to other users.**
+Other signed-in users can see your display name, @username, and bio when they search for your @username or when you are connected as friends or through a friend request. **Your email address and optional phone number are not shown to other users.**
 
 When cloud accounts are connected, account information is stored with **Supabase**, a cloud database provider that hosts data for us under contract. If cloud accounts are not connected, a profile you save stays on your phone. You don't need an account to use restaurant alerts.
 
@@ -125,7 +127,8 @@ If you turn the setting off, those stops are removed from friends' view. If you 
 We use information to:
 - Send you alerts when you stop at a fast food restaurant, in the tone you chose.
 - Create and manage your account and profile, and verify your email with a one-time code.
-- Let friends find each other, manage friend requests, and deliver friend roasts.
+- Provide account support, including using an optional phone number you chose to add.
+- Let friends find each other, manage friend requests, and deliver friend roasts. If you choose, we may in the future use an optional phone number to help friends find each other.
 - Show confirmed "Ate there" stops to accepted friends, if you turn friends' stops on.
 - Review roasts and reports for safety and moderation, and enforce our content rules.
 - Keep paid features working after a purchase.
@@ -166,7 +169,7 @@ We want to be upfront about this.
 We share information only as described here:
 - **Service providers** who help us run the app, such as Supabase for account, profile, friend, friend roast, and friends' stops storage, providers that store de-identified visit survey logs and anonymous roast copies, and any analytics or crash-reporting providers we add. They may use information only to provide services to us. If they receive de-identified data, we contractually require them not to re-identify it.
 - **Apple**, for in-app purchases, subscriptions, and App Store services.
-- **Other users and friends.** Your display name, @username, and bio can be seen by signed-in users who search for your @username. Friends you accept can see your profile and the roasts you send them. If you turn on friends' stops, accepted friends can see your confirmed "Ate there" stops (restaurant and date, never live location), as described in Section 2.9. Unless you turn that setting on, friends are not told where you were or which restaurant you stopped at.
+- **Other users and friends.** Your display name, @username, and bio can be seen by signed-in users who search for your @username. Friends you accept can see your profile and the roasts you send them. Your optional phone number is kept private to your account and is not shown to friends or in search. If you turn on friends' stops, accepted friends can see your confirmed "Ate there" stops (restaurant and date, never live location), as described in Section 2.9. Unless you turn that setting on, friends are not told where you were or which restaurant you stopped at.
 - **Partners and healthy brands through referral or affiliate links.** If you tap a link to a partner, that partner may see that you came from BurgerBurn. We do not give partners your name, contact details, or location.
 - **Buyers and licensees of aggregated, de-identified insights**, but only as described in Section 4. We contractually require them not to re-identify de-identified data.
 - **Legal and safety reasons.** We may disclose information if the law requires it, to protect our rights or users' safety, or as part of a merger, sale, or transfer of the business. If that happens, this policy still applies to your information.
@@ -182,7 +185,7 @@ We do not use third-party advertising SDKs today. If that changes, we'll update 
 - **Location:** change or turn off location access in iOS Settings > BurgerBurn > Location.
 - **Notifications:** turn them off in iOS Settings > BurgerBurn > Notifications.
 - **Tone:** choose Nice, Mean, or Savage. Savage is off until you opt in after reading its warning.
-- **Profile:** edit your display name, @username, and bio in the app, or use the app without a profile. Optional profile tags (age range, gender, and goal) are your choice. You can leave them blank.
+- **Profile:** edit your display name, @username, and bio in the app, or use the app without a profile. Optional profile tags (age range, gender, and goal) are your choice. You can leave them blank. A phone number is also optional. You can add it, change it, or remove it anytime in Edit profile.
 - **Visit survey extras:** one-tap reason tags are optional. You can skip them.
 - **Friend roasts:** pause friend roasts, mute or remove a friend, block a user, or report a roast, all in the Friends tab.
 - **Friends' stops on the map:** this setting is off by default. You can turn it on or off in the app. Turning it off removes your shared "Ate there" stops from friends' view.
@@ -223,7 +226,7 @@ We use reasonable technical and organizational measures to protect information, 
 ## 10. How long we keep information
 
 - **On your device:** settings, stop records, cached friend roasts, and alert records stay until you change them, clear them, delete your account, or delete the app.
-- **Account and profile information:** kept while your account is active, then removed when you delete your account, unless the law requires us to keep it longer. Optional profile tags you chose are removed with your account, except where they already appear in de-identified survey logs that do not identify you.
+- **Account and profile information:** kept while your account is active, then removed when you delete your account, unless the law requires us to keep it longer. An optional phone number is deleted if you remove it in Edit profile, and it is deleted with your account. Optional profile tags you chose are removed with your account, except where they already appear in de-identified survey logs that do not identify you.
 - **Friend connections, friend roasts, reports, and blocks:** kept while your account is active. When you delete your account, your friend connections, the roasts you sent or received, and your reports and blocks are removed. You can also delete a roast you wrote. Reports of abusive content may be kept for a limited time if needed to enforce our rules or as the law requires.
 - **Friends' stops:** kept while the setting is on. Turning the setting off, or deleting your account, removes those stops.
 - **De-identified visit survey logs:** kept in de-identified form. These logs do not include your name, email address, @username, phone number, account ID, or continuous personal GPS trails. The random install identifier in these logs is rotated when the account is deleted.
