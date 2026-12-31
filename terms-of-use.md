@@ -5,7 +5,7 @@
 
 These Terms of Use ("Terms") are an agreement between you and Douglas Handley ("BurgerBurn," "we," "us," or "our"). They cover your use of the BurgerBurn iPhone app and related services (the "App").
 
-**Before using BurgerBurn, every user — both free and paid — must accept these Terms of Use and our [Privacy Policy](privacy.html) on the first-launch agreement screen.** Using BurgerBurn constitutes agreement to these Terms, to the Privacy Policy, and to the collection and use of de-identified visit survey insights described in the Privacy Policy. Users who do not agree cannot use the App.
+**Before using BurgerBurn, every user — both free and paid — must accept these Terms of Use and our [Privacy Policy](privacy.html) on the first-launch agreement screen.** Share anonymous data is on by default and can be turned off later on the Profile tab. Turning it off stops future de-identified survey uploads and new anonymous roast copies. It does not lock or penalize any other feature.
 
 ---
 
@@ -28,7 +28,7 @@ These Terms of Use ("Terms") are an agreement between you and Douglas Handley ("
 
 You must be **at least 17 years old** to use the App. By using it, you confirm that you are 17 or older and that you can agree to these Terms. If you are under 18, you confirm that a parent or legal guardian has reviewed and agreed to these Terms for you.
 
-Before using BurgerBurn, every user, both free and paid, must accept these Terms of Use and the Privacy Policy on the first-launch agreement screen. Using BurgerBurn constitutes agreement to the collection and use of de-identified visit survey insights described in the Privacy Policy. Users who do not agree cannot use the App.
+Before using BurgerBurn, every user — both free and paid — must accept these Terms of Use and the Privacy Policy on the first-launch agreement screen. Share anonymous data is on by default and can be turned off later on the Profile tab. Turning it off stops future de-identified survey uploads and new anonymous roast copies. It does not lock or penalize any other feature.
 
 ## 2. What the App does
 
@@ -37,7 +37,7 @@ BurgerBurn uses your iPhone's location, with your permission, to notice when you
 - **Mean mode:** a roast.
 - **Savage mode:** a harsher roast, which may include jokes about weight and body. You must opt in after reading a warning.
 
-After a stop, the App may ask you a visit survey: whether you ate there or skipped. When you answer, BurgerBurn logs a de-identified survey event as described in Section 15 and in the Privacy Policy.
+After a stop, the App may ask you a visit survey: whether you ate there or skipped. When Share anonymous data is on and you answer, BurgerBurn logs a de-identified survey event as described in Section 15 and in the Privacy Policy.
 
 The App shows nearby fast food restaurants on a map. Restaurant locations come from OpenStreetMap (see Section 14). If you turn on friends' stops, accepted friends can see your confirmed "Ate there" stops on the map: the restaurant and the date, never your live location. That setting is off by default.
 
@@ -71,17 +71,17 @@ You understand that using an app that sends harsh or humorous messages about foo
 - Your display name, @username, and bio can be seen by other signed-in users who search for your @username or who are connected with you. Don't put private information, such as your address, in your public profile fields. An optional phone number, if you add one, is kept private to your account.
 - Give accurate information, and keep access to your email account secure. You're responsible for activity on your account.
 - Tell us right away at support@getburgerburn.com if you think someone else is using your account.
-- You can permanently delete your account in the App at any time from **Friends > Profile > Delete account**. This removes your profile, friend connections, friend roasts, and friends' stops. Anonymous copies of roast text, with names and usernames removed and with no link to any account, may be kept as described in Section 7 and in the Privacy Policy.
+- You can permanently delete your account in the App at any time from the **Profile** tab, then **Delete account**. This removes your profile, friend connections, friend roasts, and friends' stops. Anonymous copies of roast text, with names and usernames removed and with no link to any account, may be kept as described in Section 7 and in the Privacy Policy.
 
 ## 7. Friend roasts and content you write
 
-**7.1 User content.** You can add friends and write custom roasts for friends who have accepted you. A friend roast can show up in a friend's notification when they stop at a fast food restaurant. Anything you write or submit, including your display name, @username, bio, and friend roasts, is "User Content."
+**7.1 User content.** You can add friends and write custom roasts for friends who have accepted you. A friend roast can include text and an optional GIF from GIPHY. A friend roast can show up in a friend's notification when they stop at a fast food restaurant. Anything you write or submit, including your display name, @username, bio, friend roasts, and GIFs you pick, is "User Content."
 
 **7.2 You own your content, but give us a license.** You keep ownership of your User Content. By submitting roast text, you give BurgerBurn a **worldwide, royalty-free, non-exclusive license** to use, reproduce, modify, and display that roast text, in de-identified form, to operate and improve the App, including creating new in-app roast messages.
 
 By submitting other User Content, you also give us a non-exclusive, worldwide, royalty-free license to host, store, copy, display, deliver, and adapt (for example, shorten or fix formatting) that User Content to operate and provide the App, including delivering your roasts to your friends and reviewing reported content.
 
-The license for roast text used in de-identified form continues after you delete the roast or your account. BurgerBurn keeps an anonymous copy of roast text with names and usernames removed, along with the chain and whether the roast led to a skip or a stop. That copy has no link to any account. For other uses of User Content in the App, if you delete the content or your account, we'll stop using it in the App within a reasonable time, except for copies already delivered to other users, backups kept for a limited time, or uses the law allows.
+The license for roast text used in de-identified form continues after you delete the roast or your account. If Share anonymous data is on, BurgerBurn keeps an anonymous copy of roast text with names and usernames removed, along with the chain and whether the roast led to a skip or a stop. That copy has no link to any account. If you turn sharing off, we stop making new anonymous roast copies. Copies already stored stay, because they have no link to any account. For other uses of User Content in the App, if you delete the content or your account, we'll stop using it in the App within a reasonable time, except for copies already delivered to other users, backups kept for a limited time, or uses the law allows.
 
 **7.3 Your promises about your content.** You promise that:
 - You have the right to submit your User Content.
@@ -99,7 +99,9 @@ The license for roast text used in de-identified form continues after you delete
 - Infringes anyone's copyright, trademark, privacy, or other rights.
 - Is otherwise illegal or unlawful.
 
-**7.5 Moderation, reporting, and blocking.** We may review, refuse, or remove User Content, and may warn, suspend, or remove users who break these rules. BurgerBurn may review roasts for safety and moderation. We may remove content and suspend accounts. In the Friends tab, you can:
+BurgerBurn blocks extreme friend-roast content, including threats or violence toward a person, hate slurs, self-harm encouragement, and sexual content involving minors. Ordinary rude or insulting roasts are still allowed. GIFs in friend roasts come from GIPHY and are subject to GIPHY's terms.
+
+**7.5 Moderation, reporting, and blocking.** We may review, refuse, or remove User Content, and may warn, suspend, or remove users who break these rules. BurgerBurn blocks extreme friend-roast content, including threats or violence toward a person, hate slurs, self-harm encouragement, and sexual content involving minors. Ordinary rude or insulting roasts are still allowed. If you report a roast, we store the report and email it to support for review. We may remove content and suspend accounts. In the Friends tab, you can:
 - **Pause friend roasts** so friends' roasts don't appear on your stops.
 - **Mute roasts** from a specific friend, or **remove** a friend.
 - **Block** a user, which removes them from your friends and hides their roasts. Blocked users can't find you by @username.
@@ -166,9 +168,9 @@ Restaurant locations in the App come from OpenStreetMap. © OpenStreetMap contri
 
 Our [Privacy Policy](privacy.html) explains how we handle information, including location, optional accounts, friend roasts, friends' stops, and de-identified visit survey insights. It's part of these Terms.
 
-Before using BurgerBurn, every user, both free and paid, must accept these Terms of Use and the Privacy Policy on the first-launch agreement screen. Using BurgerBurn constitutes agreement to the collection and use of de-identified visit survey insights described in the Privacy Policy. Users who do not agree cannot use the App.
+Before using BurgerBurn, every user — both free and paid — must accept these Terms of Use and the Privacy Policy on the first-launch agreement screen. Share anonymous data is on by default and can be turned off later on the Profile tab. Turning it off stops future de-identified survey uploads and new anonymous roast copies. It does not lock or penalize any other feature.
 
-Whenever a user answers a visit survey in BurgerBurn — whether they ate there or skipped — BurgerBurn logs a **de-identified** survey event containing:
+Visit surveys can be logged in de-identified form if Share anonymous data is on. That switch is on by default on the Profile tab and says: Helps keep BurgerBurn free. Never tied to your name. When it is on, whenever a user answers a visit survey in BurgerBurn — whether they ate there or skipped — BurgerBurn logs a **de-identified** survey event containing:
 - Restaurant chain
 - Store or intersection, when available
 - City, state, and ZIP
@@ -183,7 +185,11 @@ Whenever a user answers a visit survey in BurgerBurn — whether they ate there 
 
 These survey logs **do not** include the user's name, email address, `@username`, phone number, account ID, or continuous personal GPS trails.
 
-Friend roasts are stored so we can deliver them. BurgerBurn may review roasts for safety and moderation. Report and block tools are available in the App. BurgerBurn keeps an anonymous copy of roast text with names and usernames removed, along with the chain and whether the roast led to a skip or a stop, with no link to any account. That anonymous copy is kept even after the roast or account is deleted and is used to improve BurgerBurn's own roast messages.
+This logging applies to free and paid users while Share anonymous data is on. The switch is on the Profile tab, on by default. When it is off, BurgerBurn stops future survey uploads. Other app features stay available. Turning it off does not lock or penalize any other feature.
+
+Friend roasts are stored so we can deliver them. BurgerBurn blocks extreme friend-roast content, including threats or violence toward a person, hate slurs, self-harm encouragement, and sexual content involving minors. Ordinary rude or insulting roasts are still allowed. If you report a roast, we store the report and email it to support for review. Report and block tools are available in the App. GIFs in friend roasts come from GIPHY and are subject to GIPHY's terms.
+
+If Share anonymous data is on, BurgerBurn keeps an anonymous copy of roast text with names and usernames removed, along with the chain and whether the roast led to a skip or a stop. That copy has no link to any account. If you turn sharing off, we stop making new anonymous roast copies. Copies already stored stay, because they have no link to any account. We use anonymous copies to improve BurgerBurn's own roast messages.
 
 Friends' stops on the map is opt-in only and off by default. When it is on, confirmed "Ate there" stops (restaurant and date, never live location) are visible to accepted friends. Turning it off or deleting the account removes them.
 
@@ -193,7 +199,7 @@ BurgerBurn maintains de-identified data in de-identified form and does not attem
 
 ## 16. Ending your use
 
-- You can stop using the App at any time by deleting it, and you can delete your account in the App from **Friends > Profile > Delete account**.
+- You can stop using the App at any time by deleting it, and you can delete your account in the App from the **Profile** tab, then **Delete account**.
 - We may suspend or end your access if you break these Terms, if the law requires it, or if we stop offering the App. If we stop offering a paid feature you already paid for, refunds are handled under Apple's policies.
 - Sections that by their nature should continue after these Terms end will continue, including Sections 7.2, 10, 11, 12, 13, 17, and 18.
 
